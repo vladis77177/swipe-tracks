@@ -25,7 +25,7 @@ YouTube Music, Deezer, SoundCloud и VK Музыку.
 
 ## Запуск
 
-**Готовый exe (Windows):** скачай `SwipeTracks.exe` из [релизов](../../releases) и запусти.
+**Готовый exe (Windows):** скачай `SwipeTracks.exe` из [релизов](https://github.com/vladis77177/swipe-tracks/releases) и запусти.
 Первый запуск может показать SmartScreen — файл без подписи: «Подробнее» → «Выполнить всё равно».
 Клади в папку, куда можно писать (Документы, рабочий стол, флешка): рядом создаётся
 `swipe-data\` с решениями и кэшем.
