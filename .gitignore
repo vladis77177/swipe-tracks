@@ -1,0 +1,9 @@
+﻿picker-data/
+swipe-data/
+build/
+dist/
+__pycache__/
+build-venv/
+.build-venv/
+*.spec
+*.log
